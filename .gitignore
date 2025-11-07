@@ -1,0 +1,5 @@
+# Ignorar todo el contenido dentro de logs/
+logs/*
+
+# Pero permitir que la carpeta logs/ exista
+!logs/.gitkeep
